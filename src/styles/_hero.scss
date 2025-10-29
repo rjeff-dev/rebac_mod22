@@ -1,3 +1,5 @@
+@use 'variable' as v;
+
 .hero{
     padding-top: 64px;
     padding-bottom: 100px;
@@ -16,7 +18,7 @@
         left: 0;
         width: 100%;
         height: 100%;
-        background-color: #000;
+        background-color: v.$textColor2;
         content: '';
         opacity: .7;
     }
@@ -26,7 +28,7 @@
         margin-bottom: 64px;
         font-size: 40px;
         line-height: 56px;
-        color: #ffffff;
+        color: v.$textColor1;
         text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
         font-weight: 800;
         text-align: center;

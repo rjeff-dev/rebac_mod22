@@ -1,0 +1,49 @@
+@use '../variable' as v;
+
+
+.infos-bar {
+    padding: 16px 24px;
+    background-color: v.$textColor1;
+    display: flex;
+    justify-content: space-between  ;
+    flex-wrap: wrap;
+    border-radius: 8px;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.2);
+
+    &__infos {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+
+        &__item {
+            font-size: 14px;
+            color: v.$textColor2;
+
+            b {
+                color: v.$textColor2;
+                font-size: 18px;
+                display: block;
+                margin-bottom: 4px;
+            }
+        } 
+    }
+
+    @media (max-width: 640px){
+        display: block;
+
+        &__infos{
+            display: block;
+
+            &__item{
+                margin-bottom: 24px;
+            }
+        }        
+    }
+
+    @media (max-width: 1024px){
+        &__infos {
+            gap: 16px;
+        }
+    }
+}

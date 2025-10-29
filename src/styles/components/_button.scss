@@ -1,0 +1,28 @@
+@use '../variable' as v;
+
+.button {
+    padding: 24px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    text-decoration: none;
+
+    &--primary {
+        color: #fff;
+        background-color: v.$purple;
+        border-radius: 8px;
+        transition: background-color 0.3s;
+    }
+
+    @media (max-width: 640px) {
+        display: block;
+        width: 100%;
+        align-items: center;
+    }
+
+    @media  (max-width: 1024px){
+        // display: flex;
+        align-items: center;
+    }
+}
